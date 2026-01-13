@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="60dp"
+    android:viewportWidth="200"
+    android:viewportHeight="60">
+
+    <!-- Background rectangle -->
+    <path
+        android:fillColor="#0066CC"
+        android:pathData="M0,0 L200,0 L200,60 L0,60 Z"/>
+
+    <!-- WSB Text -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,25 L24,25 L26,35 L28,25 L32,25 L34,35 L36,25 L40,25 L36,45 L32,45 L30,35 L28,45 L24,45 Z"/>
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,25 Q50,25 50,30 Q50,32 48,33 Q50,34 50,36 Q50,40 45,40 L42,40 L42,25 Z M45,30 L45,32 L48,32 Q48,30 45,30 Z M45,35 L45,38 Q48,38 48,36 Q48,35 45,35 Z"/>
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M55,25 Q60,25 60,30 L60,35 Q60,40 55,40 L52,40 L52,25 Z M55,28 L55,37 Q57,37 57,32.5 Q57,28 55,28 Z"/>
+
+    <!-- MERITO Text -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,25 L73,25 L76,35 L79,25 L82,25 L82,45 L79,45 L79,30 L76,40 L73,30 L73,45 L70,45 Z"/>
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M85,25 L95,25 L95,28 L88,28 L88,32 L94,32 L94,35 L88,35 L88,42 L95,42 L95,45 L85,45 Z"/>
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M98,25 L104,25 Q107,25 107,28.5 Q107,31 104,31 L107,45 L104,45 L101,31 L101,45 L98,45 Z M101,28 L101,29 L104,29 Q104,28 101,28 Z"/>
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M110,25 L113,25 L113,45 L110,45 Z"/>
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M118,25 L124,25 L124,42 L130,42 L130,45 L118,45 Z"/>
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M133,25 Q138,25 138,30 L138,40 Q138,45 133,45 Q128,45 128,40 L128,30 Q128,25 133,25 Z M133,28 Q131,28 131,32.5 Q131,37 133,37 Q135,37 135,32.5 Q135,28 133,28 Z"/>
+
+    <!-- Decorative line -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M20,50 L180,50 L180,52 L20,52 Z"/>
+
+</vector>
